@@ -1,0 +1,131 @@
+.formContainerExt {
+  width: 450px;        
+  height: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 12px;
+  background: radial-gradient(hsl(320, 50%, 50%), hsl(220, 60%, 60%));
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3),
+              inset 0 0px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  padding: 10px;
+  transition: scale 0.3s linear;
+  cursor: default;
+}
+
+.formContainerExt.enfocado{
+  scale: 1.05;
+}
+
+.formContainerExt.enfocado + .ruedaContainer{
+  filter: opacity(0.5);
+}
+
+.formContainer {
+  width: 99%;   
+  height: 99%;
+  border: 1px solid black;
+  border-radius: 10px;
+  background: linear-gradient(
+    45deg,
+    hsl(280, 90%, 70%),
+    hsl(220, 90%, 80%),
+    hsl(280, 90%, 80%)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.formTitleContainer {
+  background: linear-gradient(
+    45deg,
+    hsla(280, 90%, 80%, 0.3),
+    hsla(20, 90%, 80%, 0.3),
+    hsla(80, 90%, 80%, 0.3)
+  );
+  border-radius: 8px;
+  height: 100px;
+  padding-left: 15px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  width: 96.5%;
+}
+
+.formTitleContainer h1 {
+  margin: 0;   
+  color: hsl(270, 80%, 10%);
+  font-weight: 800;      
+  font-size: 30px;            
+}
+
+.formTitleContainer p {
+  margin: 0;
+  color: hsla(0, 0%, 20%, 0.84);
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.formFields {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 20px;
+  background: linear-gradient(
+    45deg,
+    hsla(280, 90%, 80%, 0.3),
+    hsla(20, 90%, 80%, 0.3),
+    hsla(80, 90%, 80%, 0.3)
+  );
+  color: hsl(270, 80%, 10%);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  padding: 15px 0;
+  box-sizing: border-box;
+}
+
+.buttonContainer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  height: 50px;
+}
+
+@media screen and (width < 1100px) {
+  .formContainerExt{
+    width: 400px;        
+    height: 500px;
+  }
+}
+
+@media screen and (width < 1000px) {
+  .formContainerExt{
+    width: 350px;        
+    height: 450px;
+  }
+
+  .formTitleContainer{
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 6px;
+  }
+
+  .formTitleContainer h1{
+    font-weight: 700;      
+    font-size: 25px;
+  }
+
+  .formTitleContainer p{
+    padding-right: 5px;
+  }
+}

@@ -1,0 +1,61 @@
+/* input with label */
+
+.labelContainerInput{
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.textInput{
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  font-style: italic;
+  transition: font-size 0.2s linear;
+  background: linear-gradient(45deg,hsla(220, 70%, 60%, 0.5), transparent, transparent);
+  padding-left: 4px;
+  border-radius: 1px;
+  display: flex;
+  align-items: center;
+  width: 35%;
+  margin: 5px 0;
+}
+
+.inputCampText{
+  height: 33px;
+  width: 100%;
+  margin: 5px 0;
+  font-size: 16px;
+  padding: 0 5px;
+  margin-left: 15px;
+  color: black;
+  border: none;
+  border-radius: 1px;
+  border-bottom-right-radius: 15px;
+  outline: 1px solid hsl(220, 80%, 60%);
+  background-color: rgba(19, 172, 255, 0.15);
+  box-shadow: 1.5px 1.5px 4px rgba(0, 0, 0, 0.5);
+  transition: background 0.1s linear, box-shadow 0.1s linear, transform 0.2s linear;
+}
+
+.inputCampText:focus{
+  outline: 1px solid hsl(220, 100%, 30%);
+}
+
+.inputCampText:hover{
+  background-color: rgba(19, 172, 255, 0.209);
+  box-shadow: 0.5px 0.5px 5px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transform: translateX(5px);
+}
+
+@media screen and (width < 1000px) {
+  .inputCampText{
+    height: 30px;
+  }
+
+  .textInput{
+    font-size: 17px;
+  }
+}

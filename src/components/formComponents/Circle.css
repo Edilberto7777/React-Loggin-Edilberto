@@ -1,0 +1,72 @@
+/* Rueda Container */
+
+.circleContainer{
+  width: 900px;
+  height: 900px;
+  background: linear-gradient(45deg, 
+  hsla(240, 80%, 60%, 0.8), 
+  hsla(260, 80%, 60%, 0.8),
+  hsla(280, 80%, 60%, 0.8));
+  border: 2px solid white;
+  border-radius: 50%;
+  position: absolute;
+  top: 5%;
+  left: calc(50% - 450px);
+  z-index: -20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6), inset 0 0 10px rgba(255, 255, 255, 0.6);
+  transition: filter 0.1s ease;
+}
+
+.circleExtContainer{
+  width: 700px;
+  height: 700px;
+  background: transparent;
+  border: 5px dashed white;
+  border-radius: 50%;
+  z-index: -19;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: rotacion 30s linear infinite;
+}
+
+.circleInContainer{
+  width: 95%;
+  height: 95%;
+  background: linear-gradient(180deg, hsl(270, 80%, 8%),  hsl(270, 80%, 2%), hsl(270, 80%, 2%), hsl(270, 80%, 8%));
+  border: 2px solid white;
+  filter: blur(30px);
+  border-radius: 50%;
+  z-index: -19;
+  box-shadow:  0 0 10px rgba(255, 255, 255, 0.6), inset 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes rotacion {
+  100%{transform: rotate(360deg);}
+}
+
+@media screen and (width < 1100px) {
+  .circleContainer{
+    width: 800px;
+    height: 800px;
+    top: 10%;
+    left: calc(50% - 400px);
+  }
+}
+
+@media screen and (width < 1000px) {
+  .circleContainer{
+    width: 700px;
+    height: 700px;
+    top: 15%;
+    left: calc(50% - 350px);
+  }
+
+  .circleExtContainer{
+    width: 500px;
+    height: 500px;
+  }
+}

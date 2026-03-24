@@ -1,0 +1,46 @@
+/* ---Button styles--- */
+
+.acentButton{
+  width: 120px;
+  height: 40px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 100px;
+  color: hsl(250, 95%, 10%);
+  background: linear-gradient(45deg, 
+  hsl(20, 80%, 50%),
+  hsl(340, 80%, 70%), 
+  hsl(300, 80%, 50%),
+  hsl(280, 80%, 50%), 
+  hsl(250, 80%, 50%) 
+  );
+  background-size: 200% 200%;
+  box-shadow: 0 3px 7px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.1s linear, 
+  transform 0.1s linear, 
+  background 0.35s linear,
+  scale 0.1s linear;
+}
+
+.acentButton:hover{
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+  background-position: 100% 50%;
+  cursor: pointer;
+}
+
+.acentButton:active{
+  scale: 0.98;
+  transform: translateY(0px);
+}
+
+@media screen and (width < 1000px) {
+  .acentButton{
+    width: 100px;
+    height: 35px;
+    font-size: 15px;
+    font-weight: 800;
+  }
+}

@@ -1,0 +1,35 @@
+.toastContainer{
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+  z-index: -10;
+  min-width: 250px;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 18px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  transform: translateX(500px);
+  opacity: 0;
+  transition: transform 0.2s linear, opacity 0.2s linear;
+}
+
+.toastContainer.aparecer{
+  display: flex;
+}
+
+.toastContainer.active{
+  transform: translateX(0px);
+  opacity: 1;
+}
+
+@media screen and (width < 1000px) {
+  .toastContainer{
+    font-size: 15px;
+    min-width: 200px;
+  }
+}

@@ -1,5 +1,13 @@
 ## Proyecto de un Formulario
 
+## Tecnologías
+
+- HTML
+- CSS
+- React
+- Express
+- Sqlite
+
 Formulario simple en donde tienes que ingresar tu nombre, gmail y contraseña, luego de haber ingresado dichos datos, se guardaran en una base de datos.
 
 Dependiendo de si usted se a registrado de forma correcta o no, le saldra una advertencia en la ezquina inferior derecha.
